@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PVR INOX — The Customer Journey Challenge</title>
+  <meta name="description" content="Interactive 16:9 presentation exploring PVR INOX's 6-stage customer journey, value drivers, friction points, and BPM execution fixes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="deck-viewport">
+    <div class="deck-stage" id="deckStage">
+
+      <!-- ================================================================
+           TOP CHROME (PVR INOX Corporate Keynote Navigation)
+           ================================================================ -->
+      <header class="deck-header">
+        <div class="brand-lockup">
+          <!-- Crisp Vector Wordmark matching PVR INOX corporate identity -->
+          <svg class="brand-logo-svg" viewBox="0 0 186 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="PVR INOX">
+            <rect x="0" y="3" width="4" height="32" rx="2" fill="#FFCB05"/>
+            <text x="14" y="20" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="900" font-size="18" letter-spacing="3.5">PVR</text>
+            <text x="14" y="34" fill="#CEA465" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="13" letter-spacing="4.6">INOX</text>
+            <circle cx="84" cy="24" r="2.2" fill="#FFCB05"/>
+            <text x="95" y="27" fill="#B8B8C6" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="10.5" letter-spacing="2.2">CINEMAS</text>
+          </svg>
+          <span class="brand-divider"></span>
+          <span class="brand-subtitle">Customer Journey</span>
+        </div>
+
+        <nav class="progress-rail" id="progressRail" aria-label="Presentation slides"></nav>
+
+        <div class="header-controls">
+          <div class="slide-counter" id="slideCounter"><strong>01</strong> / 10</div>
+          <button type="button" class="icon-btn" id="overviewBtn" title="Slide Overview (O)" aria-label="Slide Overview">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+              <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="notesBtn" title="Presenter Cues (S)" aria-label="Presenter Cues">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/>
+              <line x1="8" y1="23" x2="16" y2="23"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="fullscreenBtn" title="Fullscreen (F)" aria-label="Toggle Fullscreen">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- ================================================================
+           SLIDES CONTAINER (10 Full-Screen 16:9 Sections)
+           ================================================================ -->
+      <main class="slides-container">
+
+        <!-- ==============================================================
+             SLIDE 01 — OPENING HERO
+             ============================================================== -->
+        <section class="slide s1 is-active" data-slide="0" aria-label="Title">
+          <div class="slide-bg">
+            <img src="assets/hero-auditorium.jpg" alt="Luxury modern cinema auditorium illuminated by a golden projector beam" />
+          </div>
+          <div class="slide-scrim"></div>
+
+          <div class="s1-inner">
+            <div class="s1-brand-strip reveal d1">
+              <span class="s1-badge-dot">Live Strategy Deck</span>
+              <span class="s1-badge-text">Managing Business Process • Executive Case Review</span>
+            </div>
+
+            <div class="s1-hero-block">
+              <div class="s1-kicker reveal d1">PVR INOX Limited</div>
+              <h1 class="s1-title reveal d2">
+                The Customer
+                <span class="gold-line">Journey Challenge</span>
+              </h1>
+              <p class="s1-subtitle reveal d3">Mapping Friction, Value &amp; Retention</p>
+            </div>
+
+            <div class="s1-meta-bar reveal d4">
+              <div class="s1-academic">
+                <span>Managing Business Process</span>
+                <span class="sep"></span>
+                <span>TYBBA, Jai Hind College</span>
+              </div>
+              <button type="button" class="s1-start-cta" data-goto="1">
+                Begin Journey
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==============================================================
+             SLIDE 02 — SCALE & THE 4-HOUR PROCESS REALITY
+             ============================================================== -->
+        <section class="slide s2" data-slide="1" aria-label="Scale and Process Reality">
+          <div class="slide-bg">
+            <img src="assets/vip-lounge.jpg" alt="Luxury VIP cinema lounge" />
+          </div>
+          <div class="slide-scrim"></div>
+
+          <div class="slide-content">
+            <div class="eyebrow reveal d1">Scale &amp; Process Reality</div>
+
+            <div class="s2-top-grid">
+              <div>
+                <h2 class="s2-thesis reveal d2">
+                  Viewers pay for a <span class="accent-num">2.5-hour</span> film.<br />
+                  They judge a <span class="accent-num">4-hour</span> process.
+                </h2>
+                <div class="s2-scale-metrics reveal d3">
+                  <div class="s2-metric">
+                    <strong>1,779</strong>
+                    <span>Screens post-merger</span>
+                  </div>
+                  <div class="s2-metric">
+                    <strong>355</strong>
+                    <span>Multiplex properties</span>
+                  </div>
+                  <div class="s2-metric">
+                    <strong>113</strong>
+                    <span>Cities • India &amp; Sri Lanka</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="s2-truth-panel reveal d3">
+                <div class="s2-truth-label">Process Truth</div>
+                <p class="s2-truth-quote">
+                  PVR INOX doesn’t write the script — it only controls the journey <span class="text-pvr-gold">around the screen.</span>
+                </p>
+                <p style="margin-top: 12px; font-size: 16px; color: var(--ink-secondary); line-height: 1.45;">
+                  India’s largest multiplex chain post-merger, spanning mass-market screens to flagship luxury formats.
+                </p>
+              </div>
+            </div>
+
+            <!-- 4-Hour Customer Clock vs 2.5-Hour Runtime -->
+            <div class="s2-clock-wrap reveal d4">
+              <div class="s2-clock-head">
+                <span class="s2-clock-title">The 4-Hour Outing Clock vs. Film Runtime</span>
+                <div class="s2-clock-legend">
+                  <span><i class="legend-dot" style="background:#3b301c;border:1px solid #cea465"></i>PVR INOX Process Zone</span>
+                  <span><i class="legend-dot" style="background:#ffcb05"></i>Content Zone</span>
+                  <span><i class="legend-dot" style="background:#991b1b"></i>Peak Load Stress</span>
+                </div>
+              </div>
+              <div class="clock-bar">
+                <div class="clock-seg c-process">App &amp; Checkout<small>~20 min</small></div>
+                <div class="clock-seg c-process">Entry &amp; Ads<small>~25 min</small></div>
+                <div class="clock-seg c-film">Feature Film — First Half &amp; Second Half<small>~150 min (2.5 hrs)</small></div>
+                <div class="clock-seg c-peak">Interval<small>~15 min</small></div>
+                <div class="clock-seg c-process">Exit &amp; Parking<small>~20 min</small></div>
+                <div class="clock-seg c-process">Post-Show<small>~10+ min</small></div>
+              </div>
+              <div class="clock-axis">
+                <span>0:00 · DECISION</span>
+                <span>0:45 · CURTAIN</span>
+                <span>2:00 · PEAK RUSH</span>
+                <span>3:30 · EXIT</span>
+                <span>4:00+ · REFUND / LOYALTY</span>
+              </div>
+            </div>
+
+            <!-- Interactive Experience Format Strip (Adapted from pvrcinemas.com) -->
+            <div class="format-strip-wrap reveal d5">
+              <div class="format-strip-label">
+                <span>Portfolio Formats (Click to Inspect)</span>
+                <span class="format-detail-readout" id="formatReadout">Giant wall-to-wall curved screen, dual laser projection &amp; 12-channel precision audio.</span>
+              </div>
+              <div class="format-strip">
+                <button type="button" class="fmt-pill is-active" data-format="IMAX">IMAX</button>
+                <button type="button" class="fmt-pill" data-format="4DX">4DX</button>
+                <button type="button" class="fmt-pill" data-format="SCREENX">SCREENX</button>
+                <button type="button" class="fmt-pill fmt-gold" data-format="LUXE">LUXE</button>
+                <button type="button" class="fmt-pill fmt-gold" data-format="INSIGNIA">INSIGNIA</button>
+                <button type="button" class="fmt-pill" data-format="PXL">PXL</button>
+                <button type="button" class="fmt-pill fmt-gold" data-format="GOLD">GOLD</button>
+                <button type="button" class="fmt-pill" data-format="BIGPIX">BIGPIX</button>
+                <button type="button" class="fmt-pill" data-format="PLAYHOUSE">PLAYHOUSE</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==============================================================
+             SLIDE 03 — JOURNEY STAGES 1 & 2: AWARENESS & CONSIDERATION
+             ============================================================== -->
+        <section class="slide" data-slide="2" aria-label="Awareness and Consideration">
+          <div class="slide-content">
+            <!-- Persistent 6-Stage Journey Ribbon -->
+            <div class="journey-ribbon reveal d1">
+              <button type="button" class="jr-step is-current" data-goto="2"><span class="jr-num">1</span><span class="jr-label">Awareness</span></button>
+              <button type="button" class="jr-step is-current" data-goto="2"><span class="jr-num">2</span><span class="jr-label">Consideration</span></button>
+              <button type="button" class="jr-step" data-goto="3"><span class="jr-num">3</span><span class="jr-label">Purchase</span></button>
+              <button type="button" class="jr-step" data-goto="4"><span class="jr-num">4</span><span class="jr-label">Delivery</span></button>
+              <button type="button" class="jr-step" data-goto="5"><span class="jr-num">5</span><span class="jr-label">Post-Purchase</span></button>
+              <button type="button" class="jr-step" data-goto="5"><span class="jr-num">6</span><span class="jr-label">Retention</span></button>
+            </div>
+
+            <div class="eyebrow reveal d1">Six-Stage Customer Journey · Stages 01 &amp; 02</div>
+            <h2 class="slide-title reveal d2">Winning the Mind <em>Before the Ticket</em></h2>
+
+            <div class="s3-matrix reveal d3">
+              <div class="s3-head"></div>
+              <div class="s3-head col-1">
+                <div class="s3-stage-tag">Stage 01</div>
+                <div class="s3-stage-name">Awareness</div>
+              </div>
+              <div class="s3-head col-2">
+                <div class="s3-stage-tag">Stage 02</div>
+                <div class="s3-stage-name">Consideration</div>
+              </div>
+
+              <div class="s3-cell col-dim">Touchpoints</div>
+              <div class="s3-cell col-1"><p class="s3-body-text">Trailers, reels, hoardings, app alerts, re-release buzz</p></div>
+              <div class="s3-cell col-2"><p class="s3-body-text">PVR INOX app, BookMyShow, ratings, friend reviews</p></div>
+
+              <div class="s3-cell col-dim">Customer Goal</div>
+              <div class="s3-cell col-1"><p class="s3-body-text">Spot a film worth leaving home for</p></div>
+              <div class="s3-cell col-2"><p class="s3-body-text">Pick the <em>right</em> theatre, timing &amp; format</p></div>
+
+              <div class="s3-cell col-dim">Process Action</div>
+              <div class="s3-cell col-1"><p class="s3-body-text">Targeted promos, regional &amp; event-cinema curation</p></div>
+              <div class="s3-cell col-2"><p class="s3-body-text">Showtime scheduling, format tags (2D / IMAX / 4DX)</p></div>
+
+              <div class="s3-cell col-dim" style="border-bottom:none;">Core Friction</div>
+              <div class="s3-cell col-1 s3-friction-cell"><p class="s3-friction-text">“I’ll just watch it on OTT in ~4–8 weeks”</p></div>
+              <div class="s3-cell col-2 s3-friction-cell"><p class="s3-friction-text">Choice overload, awkward timings, format price jumps</p></div>
+            </div>
+
+            <!-- OTT Window Decay Strip -->
+            <div class="s3-ott-bar reveal d4">
+              <div class="ott-callout">
+                <strong>The Streaming Benchmark</strong>
+                <span>Impulse decays sharply once home viewing feels close</span>
+              </div>
+              <div class="ott-track">
+                <div class="ott-step hot">
+                  <div class="week">Days 1–3</div>
+                  <div class="desc">Peak theatrical buzz &amp; FOMO</div>
+                </div>
+                <div class="ott-step">
+                  <div class="week">Weeks 2–3</div>
+                  <div class="desc">Format &amp; offer sensitivity rises</div>
+                </div>
+                <div class="ott-step cold">
+                  <div class="week">Weeks 4–6</div>
+                  <div class="desc">“Wait for OTT” hesitation wins</div>
+                </div>
+                <div class="ott-step cold">
+                  <div class="week">Weeks 6–8</div>
+                  <div class="desc">Streaming window arrives at home</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==============================================================
+             SLIDE 04 — JOURNEY STAGE 3: PURCHASE (INTERACTIVE SIMULATOR)
+             ============================================================== -->
+        <section class="slide" data-slide="3" aria-label="Purchase Stage">
+          <div class="slide-content">
+            <div class="journey-ribbon reveal d1">
+              <button type="button" class="jr-step is-done" data-goto="2"><span class="jr-num">✓</span><span class="jr-label">Awareness</span></button>
+              <button type="button" class="jr-step is-done" data-goto="2"><span class="jr-num">✓</span><span class="jr-label">Consideration</span></button>
+              <button type="button" class="jr-step is-current" data-goto="3"><span class="jr-num">3</span><span class="jr-label">Purchase</span></button>
+              <button type="button" class="jr-step" data-goto="4"><span class="jr-num">4</span><span class="jr-label">Delivery</span></button>
+              <button type="button" class="jr-step" data-goto="5"><span class="jr-num">5</span><span class="jr-label">Post-Purchase</span></button>
+              <button type="button" class="jr-step" data-goto="5"><span class="jr-num">6</span><span class="jr-label">Retention</span></button>
+            </div>
+
+            <div class="eyebrow reveal d1">Six-Stage Customer Journey · Stage 03</div>
+            <h2 class="slide-title reveal d2">Purchase: <em>The Silent Leak</em></h2>
+
+            <div class="s4-layout">
+              <!-- Left: 4 Purchase Friction Steps -->
+              <div class="s4-steps reveal d3">
+                <div class="s4-step-item is-active">
+                  <div class="s4-num">01</div>
+                  <div>
+                    <div class="s4-step-title">Seat Selection</div>
+                    <p class="s4-step-desc">Interactive layout — prime centre rows fill fast; group gaps get blocked.</p>
+                  </div>
+                </div>
+                <div class="s4-step-item">
+                  <div class="s4-num">02</div>
+                  <div>
+                    <div class="s4-step-title">Dynamic Pricing</div>
+                    <p class="s4-step-desc">Weekend surge + format premiums reset price expectations instantly.</p>
+                  </div>
+                </div>
+                <div class="s4-step-item">
+                  <div class="s4-num">03</div>
+                  <div>
+                    <div class="s4-step-title">Add-Ons &amp; Checkout</div>
+                    <p class="s4-step-desc">Snack prompts, forced login steps, and promo-code hunting add drag.</p>
+                  </div>
+                </div>
+                <div class="s4-step-item is-alert">
+                  <div class="s4-num">04</div>
+                  <div>
+                    <div class="s4-step-title">Fee Shock &amp; Payment</div>
+                    <p class="s4-step-desc">Convenience fees + taxes inflate the final fare; UPI/OTP timeouts risk losing locked seats.</p>
+                  </div>
+                </div>
+
+                <div class="s4-metric-strip">
+                  <span>Primary BPM Metric</span>
+                  <strong>Cart Abandonment &amp; Checkout Conversion</strong>
+                </div>
+              </div>
+
+              <!-- Right: Live Interactive Auditorium & Fee-Shock Demonstrator -->
+              <div class="sim-panel reveal d4">
+                <div>
+                  <div class="sim-topbar">
+                    <span class="sim-heading">Interactive Fare Demonstrator</span>
+                    <div class="sim-toggles">
+                      <button type="button" class="sim-toggle is-on" id="toggleSurge">Weekend Surge</button>
+                      <button type="button" class="sim-toggle is-fix" id="toggleBpmFix">BPM Upfront Fix</button>
+                    </div>
+                  </div>
+
+                  <div class="screen-arc-wrap">
+                    <div class="screen-arc"></div>
+                    <div class="screen-label">All Eyes This Way · Curved Screen</div>
+                  </div>
+
+                  <div class="seat-grid-area" id="seatGridArea"></div>
+
+                  <div class="seat-legend">
+                    <span><i class="lg-box"></i>Classic (₹250+)</span>
+                    <span><i class="lg-box prime"></i>Prime Centre (₹340+)</span>
+                    <span><i class="lg-box sel"></i>Selected</span>
+                    <span><i class="lg-box occ"></i>Booked</span>
+                  </div>
+                </div>
+
+                <div class="sim-receipt">
+                  <div class="receipt-row">
+                    <span>Selected Seats</span>
+                    <strong id="rcSeatCount" style="color:var(--white)">2 seats (D-7, D-8)</strong>
+                  </div>
+                  <div class="receipt-row" id="rcBaseRow">
+                    <span class="rc-label">Base fare (Weekend surge applied)</span>
+                    <span class="rc-val">₹860</span>
+                  </div>
+                  <div class="receipt-row is-fee" id="rcFeeRow">
+                    <span>Convenience fee (added at checkout)</span>
+                    <span class="rc-val">+ ₹84</span>
+                  </div>
+                  <div class="receipt-row is-fee" id="rcGstRow">
+                    <span>GST on fee (18%)</span>
+                    <span class="rc-val">+ ₹15</span>
+                  </div>
+                  <div class="receipt-row is-total">
+                    <span>Final Payable <span class="shock-pill" id="rcShockPill">+12% fee jump</span></span>
+                    <span class="text-pvr-gold" id="rcGrandTotal">₹959</span>
+                  </div>
+                  <div class="timeout-note" id="rcTimeoutNote">
+                    <span>⚠ UPI / OTP timeout risks releasing locked seats back into inventory.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==============================================================
+             SLIDE 05 — JOURNEY STAGE 4: DELIVERY / EXPERIENCE
+             ============================================================== -->
+        <section class="slide" data-slide="4" aria-label="Delivery and Experience">
+          <div class="slide-content">
+            <div class="journey-ribbon reveal d1">
+              <button type="button" class="jr-step is-done" data-goto="2"><span class="jr-num">✓</span><span class="jr-label">Awareness</span></button>
+              <button type="button" class="jr-step is-done" data-goto="2"><span class="jr-num">✓</span><span class="jr-label">Consideration</span></button>
+              <button type="button" class="jr-step is-done" data-goto="3"><span class="jr-num">✓</span><span class="jr-label">Purchase</span></button>
+              <button type="button" class="jr-step is-current" data-goto="4"><span class="jr-num">4</span><span class="jr-label">Delivery</span></button>
+              <button type="button" class="jr-step" data-goto="5"><span class="jr-num">5</span><span class="jr-label">Post-Purchase</span></button>
+              <button type="button" class="jr-step" data-goto="5"><span class="jr-num">6</span><span class="jr-label">Retention</span></button>
+            </div>
+
+            <div class="eyebrow reveal d1">Six-Stage Customer Journey · Stage 04</div>
+            <h2 class="slide-title reveal d2">Delivery &amp; Experience: <em>Four Operational Phases</em></h2>
+
+            <div class="s5-phases reveal d3">
+              <div class="phase-node">
+                <div class="phase-head">
+                  <span class="phase-idx">Phase 01</span>
+                </div>
+                <div class="phase-title">Entry</div>
+                <p class="phase-process">Mall access → bag check → QR scan</p>
+                <div class="phase-dual">
+                  <div class="dual-box shine"><strong>Where It Shines</strong>Fast digital entry</div>
+                  <div class="dual-box break"><strong>Where It Breaks</strong>Peak-hour bottlenecks &amp; food checks</div>
+                </div>
+              </div>
+
+              <div class="phase-node">
+                <div class="phase-head">
+                  <span class="phase-idx">Phase 02</span>
+                </div>
+                <div class="phase-title">Pre-Show</div>
+                <p class="phase-process">Seating, AC, projection, sound</p>
+                <div class="phase-dual">
+                  <div class="dual-box shine"><strong>Where It Shines</strong>Big-screen immersion</div>
+                  <div class="dual-box break"><strong>Where It Breaks</strong>Long ad reels delaying showtime</div>
+                </div>
+              </div>
+
+              <div class="phase-node is-peak is-active">
+                <div class="phase-head">
+                  <span class="phase-idx">Phase 03 · ~15 Min</span>
+                  <span class="phase-badge">Peak Stress</span>
+                </div>
+                <div class="phase-title">Interval</div>
+                <p class="phase-process">F&amp;B orders, restrooms, seating return</p>
+                <div class="phase-dual">
+                  <div class="dual-box shine"><strong>Where It Shines</strong>Pre-orders &amp; LUXE in-seat dining</div>
+                  <div class="dual-box break"><strong>Where It Breaks</strong>Slow queues &amp; high snack prices</div>
+                </div>
+              </div>
+
+              <div class="phase-node">
+                <div class="phase-head">
+                  <span class="phase-idx">Phase 04</span>
+                </div>
+                <div class="phase-title">Exit</div>
+                <p class="phase-process">Hall clearance &amp; corridor outflow</p>
+                <div class="phase-dual">
+                  <div class="dual-box shine"><strong>Where It Shines</strong>Smooth multi-door exits</div>
+                  <div class="dual-box break"><strong>Where It Breaks</strong>Crowded stairs &amp; parking jams</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 15-Minute Interval Peak-Load Spike Infographic -->
+            <div class="s5-load-card reveal d4">
+              <div class="load-copy">
+                <strong>Textbook Peak-Load Bottleneck</strong>
+                <h4>~15 Minutes. Hundreds of Guests at Once.</h4>
+                <p>Simultaneous demand surges into F&amp;B counters and restrooms compress service capacity to its narrowest window.</p>
+              </div>
+              <svg class="load-svg" viewBox="0 0 880 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Operational demand load curve showing interval spike">
+                <defs>
+                  <linearGradient id="loadGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F05252" stop-opacity="0.55"/>
+                    <stop offset="55%" stop-color="#CEA465" stop-opacity="0.22"/>
+                    <stop offset="100%" stop-color="#0A0A0E" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#CEA465"/>
+                    <stop offset="52%" stop-color="#FFCB05"/>
+                    <stop offset="63%" stop-color="#F05252"/>
+                    <stop offset="76%" stop-color="#CEA465"/>
+                    <stop offset="100%" stop-color="#34D399"/>
+                  </linearGradient>
+                </defs>
+                <!-- Subtle grid -->
+                <line x1="20" y1="112" x2="860" y2="112" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                <line x1="20" y1="68" x2="860" y2="68" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 6"/>
+                <line x1="20" y1="26" x2="860" y2="26" stroke="rgba(240,82,82,0.28)" stroke-dasharray="5 5"/>
+                <text x="26" y="21" fill="#FCA5A5" font-family="Plus Jakarta Sans" font-size="11" font-weight="700" letter-spacing="1.2">COUNTER &amp; RESTROOM CAPACITY LIMIT</text>
+                <!-- Demand Curve Area -->
+                <path d="M 20 105 C 85 100, 120 62, 165 60 C 215 58, 250 96, 315 99 C 385 102, 465 102, 505 88 C 538 72, 552 14, 578 14 C 604 14, 616 74, 646 92 C 685 106, 735 104, 765 82 C 795 62, 818 68, 860 104 L 860 112 L 20 112 Z" fill="url(#loadGrad)"/>
+                <!-- Demand Stroke -->
+                <path d="M 20 105 C 85 100, 120 62, 165 60 C 215 58, 250 96, 315 99 C 385 102, 465 102, 505 88 C 538 72, 552 14, 578 14 C 604 14, 616 74, 646 92 C 685 106, 735 104, 765 82 C 795 62, 818 68, 860 104" stroke="url(#lineGrad)" stroke-width="3.5" stroke-linecap="round"/>
+                <!-- Peak dot -->
+                <circle cx="578" cy="14" r="6" fill="#F05252" stroke="#FFFFFF" stroke-width="2"/>
+                <rect x="602" y="4" width="160" height="24" rx="12" fill="rgba(240,82,82,0.22)" stroke="rgba(240,82,82,0.55)"/>
+                <text x="682" y="20" text-anchor="middle" fill="#FECACA" font-family="Plus Jakarta Sans" font-size="11" font-weight="800">INTERVAL SPIKE (~15m)</text>
+                <!-- X-axis labels -->
+                <text x="165" y="132" text-anchor="middle" fill="#B8B8C6" font-family="Plus Jakarta Sans" font-size="12" font-weight="700">ENTRY RUSH</text>
+                <text x="390" y="132" text-anchor="middle" fill="#B8B8C6" font-family="Plus Jakarta Sans" font-size="12" font-weight="700">FIRST HALF (SEATED)</text>
+                <text x="578" y="132" text-anchor="middle" fill="#FCA5A5" font-family="Plus Jakarta Sans" font-size="12" font-weight="800">INTERVAL</text>
+                <text x="795" y="132" text-anchor="middle" fill="#B8B8C6" font-family="Plus Jakarta Sans" font-size="12" font-weight="700">EXIT WAVE</text>
+              </svg>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==============================================================
+             SLIDE 06 — JOURNEY STAGES 5 & 6: POST-PURCHASE & RETENTION
+             ============================================================== -->
+        <section class="slide" data-slide="5" aria-label="Post-Purchase and Retention">
+          <div class="slide-content">
+            <div class="journey-ribbon reveal d1">
+              <button type="button" class="jr-step is-done" data-goto="2"><span class="jr-num">✓</span><span class="jr-label">Awareness</span></button>
+              <button type="button" class="jr-step is-done" data-goto="2"><span class="jr-num">✓</span><span class="jr-label">Consideration</span></button>
+              <button type="button" class="jr-step is-done" data-goto="3"><span class="jr-num">✓</span><span class="jr-label">Purchase</span></button>
+              <button type="button" class="jr-step is-done" data-goto="4"><span class="jr-num">✓</span><span class="jr-label">Delivery</span></button>
+              <button type="button" class="jr-step is-current" data-goto="5"><span class="jr-num">5</span><span class="jr-label">Post-Purchase</span></button>
+              <button type="button" class="jr-step is-current" data-goto="5"><span class="jr-num">6</span><span class="jr-label">Retention</span></button>
+            </div>
+
+            <div class="eyebrow reveal d1">Six-Stage Customer Journey · Stages 05 &amp; 06</div>
+            <h2 class="slide-title reveal d2">After the Credits: <em>Recovery &amp; Return Loops</em></h2>
+
+            <div class="s6-layout">
+              <div>
+                <div class="s6-matrix reveal d3">
+                  <div class="s3-head"></div>
+                  <div class="s3-head c5">
+                    <div class="s3-stage-tag">Stage 05</div>
+                    <div class="s3-stage-name" style="font-size:26px;">Post-Purchase</div>
+                  </div>
+                  <div class="s3-head c6">
+                    <div class="s3-stage-tag">Stage 06</div>
+                    <div class="s3-stage-name" style="font-size:26px;">Retention</div>
+                  </div>
+
+                  <div class="s6-cell dim">Touchpoints</div>
+                  <div class="s6-cell c5"><p class="s6-text">E-receipt, feedback QR, refund tickets, social posts</p></div>
+                  <div class="s6-cell c6"><p class="s6-text">Loyalty points, weekday passes, premiere alerts</p></div>
+
+                  <div class="s6-cell dim">Customer Goal</div>
+                  <div class="s6-cell c5"><p class="s6-text">Quick fixes if something failed; easy sharing</p></div>
+                  <div class="s6-cell c6"><p class="s6-text">Rewards that justify coming back next month</p></div>
+
+                  <div class="s6-cell dim">Process Action</div>
+                  <div class="s6-cell c5"><p class="s6-text">Automated refunds, NPS surveys, support routing</p></div>
+                  <div class="s6-cell c6"><p class="s6-text">Personalized picks, passes, cult re-releases</p></div>
+
+                  <div class="s6-cell dim" style="border-bottom:none;">Core Friction</div>
+                  <div class="s6-cell c5 s6-friction"><p class="s6-friction-text">Slow refunds &amp; clunky complaint resolution</p></div>
+                  <div class="s6-cell c6 s6-friction"><p class="s6-friction-text">Generic spam alerts &amp; weak mid-week value</p></div>
+                </div>
+
+                <div class="s6-verdict-bar reveal d4">
+                  <div class="verdict-pill good">
+                    <div class="verdict-icon">✓</div>
+                    <div>
+                      <strong>One smooth refund</strong>
+                      <span>Protects trust and saves a loyal customer for years.</span>
+                    </div>
+                  </div>
+                  <div class="verdict-pill bad">
+                    <div class="verdict-icon">!</div>
+                    <div>
+                      <strong>One ignored complaint</strong>
+                      <span>Goes straight onto Instagram and X within minutes.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Closed-Loop Retention Flywheel SVG -->
+              <div class="flywheel-panel reveal d4">
+                <div class="flywheel-title">Closed-Loop Retention Engine</div>
+                <svg class="flywheel-svg" viewBox="0 0 380 350" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Closed-loop retention flywheel diagram">
+                  <defs>
+                    <linearGradient id="fwGold" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#FFCB05"/>
+                      <stop offset="100%" stop-color="#CEA465"/>
+                    </linearGradient>
+                  </defs>
+                  <!-- Outer dashed orbit -->
+                  <circle cx="190" cy="175" r="126" stroke="rgba(206,164,101,0.28)" stroke-width="2" stroke-dasharray="6 8"/>
+                  <!-- Directional arcs -->
+                  <path d="M 190 49 A 126 126 0 0 1 308 132" stroke="url(#fwGold)" stroke-width="4.5" stroke-linecap="round"/>
+                  <path d="M 310 212 A 126 126 0 0 1 190 301" stroke="#34D399" stroke-width="4.5" stroke-linecap="round"/>
+                  <path d="M 145 293 A 126 126 0 0 1 68 150" stroke="url(#fwGold)" stroke-width="4.5" stroke-linecap="round"/>
+                  <!-- Center core -->
+                  <circle cx="190" cy="175" r="56" fill="#13131A" stroke="rgba(255,203,5,0.55)" stroke-width="2"/>
+                  <text x="190" y="170" text-anchor="middle" fill="#FFCB05" font-family="Plus Jakarta Sans" font-size="13" font-weight="900" letter-spacing="1.5">HABIT</text>
+                  <text x="190" y="188" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans" font-size="12" font-weight="700">LOOP</text>
+                  <!-- Nodes -->
+                  <g>
+                    <rect x="122" y="16" width="136" height="44" rx="22" fill="#181822" stroke="#CEA465" stroke-width="1.5"/>
+                    <text x="190" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans" font-size="13" font-weight="800">Fast Recovery</text>
+                  </g>
+                  <g>
+                    <rect x="242" y="153" width="128" height="44" rx="22" fill="#181822" stroke="#34D399" stroke-width="1.5"/>
+                    <text x="306" y="179" text-anchor="middle" fill="#D1FAE5" font-family="Plus Jakarta Sans" font-size="13" font-weight="800">Trust &amp; NPS</text>
+                  </g>
+                  <g>
+                    <rect x="112" y="286" width="156" height="44" rx="22" fill="#181822" stroke="#FFCB05" stroke-width="1.5"/>
+                    <text x="190" y="312" text-anchor="middle" fill="#FFCB05" font-family="Plus Jakarta Sans" font-size="13" font-weight="800">Passes &amp; Points</text>
+                  </g>
+                  <g>
+                    <rect x="10" y="153" width="128" height="44" rx="22" fill="#181822" stroke="#CEA465" stroke-width="1.5"/>
+                    <text x="74" y="179" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans" font-size="13" font-weight="800">Next Friday</text>
+                  </g>
+                </svg>
+                <p class="flywheel-caption">Every completed loop lowers acquisition cost and feeds Stage 01 organic buzz.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==============================================================
+             SLIDE 07 — 5 MOMENTS THAT ATTRACT MORE CUSTOMERS
+             ============================================================== -->
+        <section class="slide" data-slide="6" aria-label="Five Moments That Attract Customers">
+          <div class="slide-content">
+            <div class="s7-header-row">
+              <div>
+                <div class="eyebrow reveal d1">Value Creation Engine</div>
+                <h2 class="slide-title reveal d2">Five Moments That <em>Attract Customers</em></h2>
+              </div>
+              <div class="lever-legend reveal d2">
+                <span class="lever-chip">Speed</span>
+                <span class="lever-chip">Deal</span>
+                <span class="lever-chip">Uncopyable Experience</span>
+              </div>
+            </div>
+
+            <div class="s7-pillars reveal d3">
+              <article class="attract-pillar is-expanded">
+                <img src="assets/audience-immersion.jpg" alt="Packed audience watching panoramic cinema screen" />
+                <div class="pillar-body">
+                  <div class="pillar-num">01</div>
+                  <span class="pillar-stage">Awareness</span>
+                  <h3 class="pillar-title">Re-Releases &amp; Event Cinema</h3>
+                  <p class="pillar-desc">Cult classics, anime, concerts &amp; live matches pull Gen Z off OTT.</p>
+                  <div class="pillar-lever">Lever · Uncopyable</div>
+                </div>
+              </article>
+
+              <article class="attract-pillar">
+                <img src="assets/hero-auditorium.jpg" alt="Premium IMAX cinema auditorium" />
+                <div class="pillar-body">
+                  <div class="pillar-num">02</div>
+                  <span class="pillar-stage">Consideration</span>
+                  <h3 class="pillar-title">Premium Formats</h3>
+                  <p class="pillar-desc">IMAX, 4DX, ScreenX &amp; LUXE make the outing uncopyable at home.</p>
+                  <div class="pillar-lever">Lever · Uncopyable</div>
+                </div>
+              </article>
+
+              <article class="attract-pillar">
+                <img src="assets/closing-projector.jpg" alt="Cinema projector golden light rays" />
+                <div class="pillar-body">
+                  <div class="pillar-num">03</div>
+                  <span class="pillar-stage">Purchase</span>
+                  <h3 class="pillar-title">Bank Offers &amp; Combos</h3>
+                  <p class="pillar-desc">Card BOGO perks, group deals &amp; weekday pricing soften ticket shock.</p>
+                  <div class="pillar-lever">Lever · Deal</div>
+                </div>
+              </article>
+
+              <article class="attract-pillar">
+                <img src="assets/gourmet-popcorn.jpg" alt="Gourmet caramel popcorn and chilled beverage in dark cinema lounge" />
+                <div class="pillar-body">
+                  <div class="pillar-num">04</div>
+                  <span class="pillar-stage">Delivery / Experience</span>
+                  <h3 class="pillar-title">QR Entry &amp; In-Seat Dining</h3>
+                  <p class="pillar-desc">Skipping lines and ordering from your seat feels effortless.</p>
+                  <div class="pillar-lever">Lever · Speed</div>
+                </div>
+              </article>
+
+              <article class="attract-pillar">
+                <img src="assets/lobby-corridor.jpg" alt="Luxury multiplex corridor illuminated in champagne gold" />
+                <div class="pillar-body">
+                  <div class="pillar-num">05</div>
+                  <span class="pillar-stage">Retention</span>
+                  <h3 class="pillar-title">Passes &amp; Loyalty Loops</h3>
+                  <p class="pillar-desc">Weekday subscription passes &amp; redeemable points turn one-offs into habits.</p>
+                  <div class="pillar-lever">Lever · Deal + Habit</div>
+                </div>
+              </article>
+            </div>
+
+            <div class="s7-synthesis reveal d4">
+              <span>Every attraction moment sells one of three things: <em>speed, a deal, or something a phone screen can’t copy.</em></span>
+              <span style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-champagne);font-weight:800;">Click any pillar to spotlight</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==============================================================
+             SLIDE 08 — 5 MOMENTS THAT LOSE CUSTOMERS (WATERFALL)
+             ============================================================== -->
+        <section class="slide" data-slide="7" aria-label="Five Moments That Lose Customers">
+          <div class="slide-content">
+            <div class="eyebrow reveal d1" style="color:#fca5a5;">Attrition Diagnostics</div>
+            <h2 class="slide-title reveal d2">Five Moments That <em style="color:#f87171;">Lose Customers</em></h2>
+
+            <div class="s8-layout">
+              <!-- Left: Customer Value Leakage Waterfall SVG -->
+              <div class="waterfall-panel reveal d3">
+                <div class="wf-head">
+                  <span class="wf-title">Illustrative Journey Retention Waterfall</span>
+                  <span class="wf-note">Cumulative friction impact across 6 stages</span>
+                </div>
+
+                <svg class="wf-svg" viewBox="0 0 640 370" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Waterfall chart of 5 customer loss moments">
+                  <!-- Horizontal guidelines -->
+                  <line x1="42" y1="44" x2="622" y2="44" stroke="rgba(255,255,255,0.08)" stroke-dasharray="4 4"/>
+                  <line x1="42" y1="112" x2="622" y2="112" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4"/>
+                  <line x1="42" y1="180" x2="622" y2="180" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4"/>
+                  <line x1="42" y1="248" x2="622" y2="248" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4"/>
+                  <line x1="42" y1="316" x2="622" y2="316" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+
+                  <text x="34" y="48" text-anchor="end" fill="#8F8FA0" font-size="11" font-weight="700">100</text>
+                  <text x="34" y="184" text-anchor="end" fill="#8F8FA0" font-size="11" font-weight="700">50</text>
+                  <text x="34" y="320" text-anchor="end" fill="#8F8FA0" font-size="11" font-weight="700">0</text>
+
+                  <!-- Start Interest Bar -->
+                  <rect x="52" y="44" width="66" height="272" rx="6" fill="url(#wfStart)" stroke="#CEA465" stroke-width="1"/>
+                  <defs>
+                    <linearGradient id="wfStart" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#CEA465"/>
+                      <stop offset="100%" stop-color="#5E4826"/>
+                    </linearGradient>
+                    <linearGradient id="wfDrop" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#F05252"/>
+                      <stop offset="100%" stop-color="#8A1C1C"/>
+                    </linearGradient>
+                  </defs>
+                  <text x="85" y="36" text-anchor="middle" fill="#F0CA82" font-size="12" font-weight="800">High Buzz</text>
+                  <text x="85" y="338" text-anchor="middle" fill="#C4C4CF" font-size="11" font-weight="700">INTEREST</text>
+
+                  <!-- Connectors + 5 Loss Drop Bars -->
+                  <line x1="118" y1="44" x2="132" y2="44" stroke="rgba(255,255,255,0.3)" stroke-dasharray="2 2"/>
+                  <g class="wf-bar" style="opacity:1;filter:drop-shadow(0 0 12px rgba(240,82,82,0.7))">
+                    <rect x="132" y="44" width="64" height="52" rx="6" fill="url(#wfDrop)"/>
+                    <text x="164" y="75" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="900">−L1</text>
+                    <text x="164" y="338" text-anchor="middle" fill="#FCA5A5" font-size="11" font-weight="700">OTT</text>
+                  </g>
+
+                  <line x1="196" y1="96" x2="210" y2="96" stroke="rgba(255,255,255,0.3)" stroke-dasharray="2 2"/>
+                  <g class="wf-bar" style="opacity:0.65">
+                    <rect x="210" y="96" width="64" height="46" rx="6" fill="url(#wfDrop)"/>
+                    <text x="242" y="124" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="900">−L2</text>
+                    <text x="242" y="338" text-anchor="middle" fill="#FCA5A5" font-size="11" font-weight="700">FEES</text>
+                  </g>
+
+                  <line x1="274" y1="142" x2="288" y2="142" stroke="rgba(255,255,255,0.3)" stroke-dasharray="2 2"/>
+                  <g class="wf-bar" style="opacity:0.65">
+                    <rect x="288" y="142" width="64" height="36" rx="6" fill="url(#wfDrop)"/>
+                    <text x="320" y="165" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="900">−L3</text>
+                    <text x="320" y="338" text-anchor="middle" fill="#FCA5A5" font-size="11" font-weight="700">ADS</text>
+                  </g>
+
+                  <line x1="352" y1="178" x2="366" y2="178" stroke="rgba(255,255,255,0.3)" stroke-dasharray="2 2"/>
+                  <g class="wf-bar" style="opacity:0.65">
+                    <rect x="366" y="178" width="64" height="48" rx="6" fill="url(#wfDrop)"/>
+                    <text x="398" y="207" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="900">−L4</text>
+                    <text x="398" y="338" text-anchor="middle" fill="#FCA5A5" font-size="11" font-weight="700">F&amp;B</text>
+                  </g>
+
+                  <line x1="430" y1="226" x2="444" y2="226" stroke="rgba(255,255,255,0.3)" stroke-dasharray="2 2"/>
+                  <g class="wf-bar" style="opacity:0.65">
+                    <rect x="444" y="226" width="64" height="34" rx="6" fill="url(#wfDrop)"/>
+                    <text x="476" y="248" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="900">−L5</text>
+                    <text x="476" y="338" text-anchor="middle" fill="#FCA5A5" font-size="11" font-weight="700">CHURN</text>
+                  </g>
+
+                  <!-- Surviving Loyal Customers -->
+                  <line x1="508" y1="260" x2="528" y2="260" stroke="rgba(255,255,255,0.3)" stroke-dasharray="2 2"/>
+                  <rect x="528" y="260" width="84" height="56" rx="6" fill="#1F4F42" stroke="#34D399" stroke-width="1.5"/>
+                  <text x="570" y="251" text-anchor="middle" fill="#34D399" font-size="12" font-weight="800">Retained Base</text>
+                  <text x="570" y="338" text-anchor="middle" fill="#34D399" font-size="11" font-weight="800">RETURN</text>
+                </svg>
+
+                <p class="wf-bottom-quote">
+                  Customers rarely stop coming because of the seat — they leave because of <span>fee surprises, ads, and queues.</span>
+                </p>
+              </div>
+
+              <!-- Right: 5 Loss Moments Detailed Rows -->
+              <div class="loss-list reveal d4">
+                <div class="loss-row is-active">
+                  <div class="loss-idx">01</div>
+                  <div>
+                    <div class="loss-row-top">
+                      <span class="loss-row-title">“Wait for OTT” Fatigue</span>
+                      <span class="loss-stage">Awareness / Consideration</span>
+                    </div>
+                    <p class="loss-row-desc">Weak buzz + ~4–8 week streaming windows kill impulse visits.</p>
+                  </div>
+                </div>
+
+                <div class="loss-row">
+                  <div class="loss-idx">02</div>
+                  <div>
+                    <div class="loss-row-top">
+                      <span class="loss-row-title">Convenience Fee Shock</span>
+                      <span class="loss-stage">Purchase</span>
+                    </div>
+                    <p class="loss-row-desc">Last-second charges, forced logins &amp; payment glitches trigger instant drop-off.</p>
+                  </div>
+                </div>
+
+                <div class="loss-row">
+                  <div class="loss-idx">03</div>
+                  <div>
+                    <div class="loss-row-top">
+                      <span class="loss-row-title">Excessive Pre-Show Ads</span>
+                      <span class="loss-stage">Delivery / Experience</span>
+                    </div>
+                    <p class="loss-row-desc">Long commercial blocks after paying premium prices break trust.</p>
+                  </div>
+                </div>
+
+                <div class="loss-row">
+                  <div class="loss-idx">04</div>
+                  <div>
+                    <div class="loss-row-top">
+                      <span class="loss-row-title">F&amp;B Sticker Shock + Queue Chaos</span>
+                      <span class="loss-stage">Delivery / Experience</span>
+                    </div>
+                    <p class="loss-row-desc">Steep snack prices + rushed interval lines fuel peak resentment.</p>
+                  </div>
+                </div>
+
+                <div class="loss-row">
+                  <div class="loss-idx">05</div>
+                  <div>
+                    <div class="loss-row-top">
+                      <span class="loss-row-title">Slow Recovery &amp; Spam</span>
+                      <span class="loss-stage">Post-Purchase / Retention</span>
+                    </div>
+                    <p class="loss-row-desc">Delayed refunds, bot-heavy support &amp; irrelevant pushes trigger churn.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==============================================================
+             SLIDE 09 — BPM FIXES: TURNING FRICTION INTO RETENTION
+             ============================================================== -->
+        <section class="slide" data-slide="8" aria-label="BPM Solutions">
+          <div class="slide-content">
+            <div class="s9-top-bar">
+              <div>
+                <div class="eyebrow reveal d1">Business Process Management Solutions</div>
+                <h2 class="slide-title reveal d2">Turning Friction <em>Into Retention</em></h2>
+              </div>
+
+              <div class="state-switch reveal d2" role="group" aria-label="BPM View Mode">
+                <button type="button" class="state-btn" data-mode="before">Friction Only</button>
+                <button type="button" class="state-btn is-active" data-mode="full">Full BPM Map</button>
+                <button type="button" class="state-btn" data-mode="after">Re-Engineered</button>
+              </div>
+            </div>
+
+            <div class="bpm-matrix reveal d3" id="bpmMatrix">
+              <div class="bpm-head-row">
+                <span>Friction Point</span>
+                <span></span>
+                <span>Process Fix</span>
+                <span></span>
+                <span>Business Impact</span>
+              </div>
+
+              <div class="bpm-row">
+                <div class="bpm-friction"><i class="bpm-dot-red"></i>Checkout fee shock</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-fix">Show all-inclusive price on the seat map</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-impact"><i class="bpm-dot-green"></i>Higher checkout completion</div>
+              </div>
+
+              <div class="bpm-row">
+                <div class="bpm-friction"><i class="bpm-dot-red"></i>Ad frustration</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-fix">Display exact “Movie Starts At” time in-app</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-impact"><i class="bpm-dot-green"></i>Better trust &amp; on-time entry</div>
+              </div>
+
+              <div class="bpm-row">
+                <div class="bpm-friction"><i class="bpm-dot-red"></i>Interval pileups</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-fix">QR seat-side ordering + express pickup</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-impact"><i class="bpm-dot-green"></i>Faster throughput &amp; F&amp;B lift</div>
+              </div>
+
+              <div class="bpm-row">
+                <div class="bpm-friction"><i class="bpm-dot-red"></i>Refund delays</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-fix">One-tap auto-refunds for cancelled shows</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-impact"><i class="bpm-dot-green"></i>Shorter resolution SLA, lower churn</div>
+              </div>
+
+              <div class="bpm-row">
+                <div class="bpm-friction"><i class="bpm-dot-red"></i>Empty weekday halls</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-fix">Tiered flex-pricing &amp; student/pass drops</div>
+                <div class="bpm-arrow">→</div>
+                <div class="bpm-impact"><i class="bpm-dot-green"></i>Higher off-peak utilization</div>
+              </div>
+            </div>
+
+            <div class="s9-footer-strip reveal d4">
+              <strong>Not one of these needs a new multiplex — just tighter execution on the existing process.</strong>
+              <span class="zero-capex-badge">Zero New Real Estate CapEx</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==============================================================
+             SLIDE 10 — GRAND CLOSING & Q&A
+             ============================================================== -->
+        <section class="slide s10" data-slide="9" aria-label="Closing">
+          <div class="slide-bg">
+            <img src="assets/closing-projector.jpg" alt="Minimalist cinema projector lens casting golden light rays" />
+          </div>
+          <div class="slide-scrim"></div>
+
+          <div class="s10-inner">
+            <div class="eyebrow reveal d1">PVR INOX · Customer Journey Strategy</div>
+
+            <div class="s10-statement">
+              <h2 class="s10-lead reveal d2">
+                Bollywood builds the hype.
+                <span>PVR INOX engineers the moment.</span>
+              </h2>
+              <div class="s10-pillars reveal d3">
+                <span>Win the booking.</span>
+                <span class="dot"></span>
+                <span>Respect their time.</span>
+                <span class="dot"></span>
+                <span>Earn the next Friday.</span>
+              </div>
+            </div>
+
+            <div class="s10-qa-row reveal d4">
+              <div class="s10-thanks">
+                Thank You — Questions?
+                <small>Managing Business Process • TYBBA, Jai Hind College</small>
+              </div>
+              <div class="s10-actions">
+                <button type="button" class="btn-outline-gold" onclick="document.getElementById('overviewBtn').click()">View All 10 Slides</button>
+                <button type="button" class="s1-start-cta" data-goto="0">Restart Deck</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       OVERVIEW GRID MODAL (O Key)
+       ================================================================== -->
+  <div class="overview-modal" id="overviewModal" role="dialog" aria-modal="true" aria-label="Presentation overview">
+    <div class="overview-head">
+      <h2>Presentation Map · 10 Sections</h2>
+      <button type="button" class="icon-btn" id="overviewCloseBtn" aria-label="Close overview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </div>
+
+  <!-- ==================================================================
+       OPTIONAL LIVE PRESENTER CUE DRAWER (S Key — Hidden on Projector)
+       ================================================================== -->
+  <aside class="notes-drawer" id="notesDrawer" aria-label="Presenter Cues">
+    <div class="notes-head">
+      <span>Live Presenter Cue</span>
+      <button type="button" class="icon-btn" id="notesCloseBtn" aria-label="Close presenter cues">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="notesSlideNum" style="font-size:12px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold-champagne);">Slide 01</div>
+    <div class="notes-slide-name" id="notesSlideTitle">The Customer Journey Challenge</div>
+    <div class="notes-cue" id="notesCueText"></div>
+    <div class="notes-timing" id="notesTiming"></div>
+    <div class="notes-tip">
+      Press <strong>S</strong> to toggle this drawer at any time. Keep it closed during projector display so the audience only sees the clean cinematic keynote.
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
